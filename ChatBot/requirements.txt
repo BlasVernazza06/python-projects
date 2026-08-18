@@ -1,0 +1,4 @@
+openai==2.7.2
+python-dotenv==1.0.1
+
+
